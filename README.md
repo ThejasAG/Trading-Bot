@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Binance Futures Testnet Trading Bot
 
 A clean, production-quality Python CLI application for placing orders on the Binance Futures Testnet (USDT-M).
@@ -71,3 +72,6 @@ Logs are stored in `logs/app.log`. They include details of API requests, respons
 - `logs/`: Directory for log files.
 - `requirements.txt`: Python dependencies.
 - `README.md`: Documentation.
+=======
+# Trading-Bot
+>>>>>>> a32a90ee717ccc3e66c160a8c206b6f67ed1cfd3
